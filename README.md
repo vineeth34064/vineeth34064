@@ -29,13 +29,19 @@ I build AI-powered applications, full-stack platforms and practical automation s
 <tr>
 <td width="50%" valign="top">
 <h3>Hostel Administration System</h3>
-<a href="https://github.com/vineeth34064/HOSTEL-ADMINISTRATION-SYSTEM"><img src="https://raw.githubusercontent.com/vineeth34064/HOSTEL-ADMINISTRATION-SYSTEM/main/frontend/public/hostel.jpeg" width="100%" height="160" alt="Hostel project image" /></a>
+<a href="https://github.com/vineeth34064/HOSTEL-ADMINISTRATION-SYSTEM"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=0&amp;r=HOSTEL-ADMINISTRATION-SYSTEM&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=0&amp;r=HOSTEL-ADMINISTRATION-SYSTEM&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Hostel Administration System — full-stack student and administrator workflows" />
+</picture></a>
 <p>Team-led full-stack platform for student and administrator workflows, with an AI chatbot.</p>
 <p><a href="https://github.com/vineeth34064/HOSTEL-ADMINISTRATION-SYSTEM">Code</a> · <a href="https://hostel-administration-system-fgvf.onrender.com/">Demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>DropDress</h3>
-<a href="https://dropdress-neural.vercel.app"><img src="https://raw.githubusercontent.com/vineeth34064/DROPDRESS/main/frontend/src/assets/hero.png" width="100%" height="160" alt="DropDress application hero artwork" /></a>
+<a href="https://dropdress-neural.vercel.app"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=1&amp;r=DROPDRESS&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=1&amp;r=DROPDRESS&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="DropDress — AI-assisted wardrobe management" />
+</picture></a>
 <p>AI-assisted wardrobe management, outfit recommendations and virtual try-on.</p>
 <p><a href="https://github.com/vineeth34064/DROPDRESS">Code</a> · <a href="https://dropdress-neural.vercel.app/">Demo</a></p>
 </td>
@@ -43,13 +49,19 @@ I build AI-powered applications, full-stack platforms and practical automation s
 <tr>
 <td width="50%" valign="top">
 <h3>SkillSwap</h3>
-<a href="https://skillswap-vineet.netlify.app/"><img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?w=800&amp;auto=format&amp;fit=crop&amp;q=80" width="100%" height="160" alt="Team learning concept photo" /></a>
+<a href="https://skillswap-vineet.netlify.app/"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=2&amp;r=skillswap&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=2&amp;r=skillswap&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="SkillSwap — peer learning through time credits" />
+</picture></a>
 <p>Peer-to-peer learning platform using time credits instead of money.</p>
 <p><a href="https://github.com/vineeth34064/skillswap">Code</a> · <a href="https://skillswap-vineet.netlify.app/">Demo</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>SplitLedger</h3>
-<a href="https://split-ledger-swart.vercel.app"><img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&amp;auto=format&amp;fit=crop&amp;q=80" width="100%" height="160" alt="Financial accounting concept photo" /></a>
+<a href="https://split-ledger-swart.vercel.app"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=3&amp;r=SplitLedger&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=3&amp;r=SplitLedger&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="SplitLedger — shared expenses and settlements" />
+</picture></a>
 <p>Shared expense tracking and settlement for groups.</p>
 <p><a href="https://github.com/vineeth34064/SplitLedger">Code</a> · <a href="https://split-ledger-swart.vercel.app">Demo</a></p>
 </td>
@@ -57,13 +69,13 @@ I build AI-powered applications, full-stack platforms and practical automation s
 <tr>
 <td width="50%" valign="top">
 <h3>GTE-PPIS Gated</h3>
-<a href="https://github.com/vineeth34064/gte-ppis-gated"><img src="https://cdn.rcsb.org/images/structures/8t74_model-1.jpeg" width="100%" height="160" alt="Illustrative protein complex structure, PDB 8T74" /></a>
+
 <p>Research experiments on graph-based protein–protein interaction site prediction.</p>
 <p><a href="https://github.com/vineeth34064/gte-ppis-gated">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>Zomato Sentiment Analysis</h3>
-<a href="https://github.com/vineeth34064/zomato-review-sentiment-analysis"><img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=800&amp;auto=format&amp;fit=crop&amp;q=80" width="100%" height="160" alt="Restaurant concept photo" /></a>
+
 <p>NLP-based analysis of restaurant reviews.</p>
 <p><a href="https://github.com/vineeth34064/zomato-review-sentiment-analysis">Code</a></p>
 </td>
@@ -71,13 +83,19 @@ I build AI-powered applications, full-stack platforms and practical automation s
 <tr>
 <td width="50%" valign="top">
 <h3>Ruleway</h3>
-<a href="https://github.com/vineeth34064/Ruleway"><img src="https://raw.githubusercontent.com/vineeth34064/Ruleway/main/docs/screenshots/landing.webp" width="100%" height="160" alt="Ruleway application landing page screenshot" /></a>
+<a href="https://github.com/vineeth34064/Ruleway"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=6&amp;r=Ruleway&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=6&amp;r=Ruleway&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Ruleway — smart traffic regulation and GPS ride monitoring" />
+</picture></a>
 <p>Smart traffic regulation application featuring GPS ride monitoring, parking lookup, trip history, a local document wallet and a searchable India and Karnataka traffic rulebook.</p>
 <p><a href="https://github.com/vineeth34064/Ruleway">Code</a></p>
 </td>
 <td width="50%" valign="top">
 <h3>AGENTVERSE</h3>
-<a href="https://github.com/vineeth34064/AGENTVERSE"><img src="https://raw.githubusercontent.com/vineeth34064/AGENTVERSE/main/docs/dashboard-agent-loop.png" width="100%" height="160" alt="AGENTVERSE autonomous agent simulation screenshot" /></a>
+<a href="https://github.com/vineeth34064/AGENTVERSE"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=7&amp;r=AGENTVERSE&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=7&amp;r=AGENTVERSE&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="AGENTVERSE — interactive AI and agentic engineering learning platform" />
+</picture></a>
 <p>Interactive AI engineering learning platform with live simulations of gradient descent, neural networks, Transformers, RAG and autonomous agents, plus 14 curriculum stages and 21 engineering project specifications.</p>
 <p><a href="https://github.com/vineeth34064/AGENTVERSE">Code</a></p>
 </td>
