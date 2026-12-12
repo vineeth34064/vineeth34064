@@ -80,6 +80,18 @@ I build AI-powered applications, full-stack platforms and practical automation s
 <p><a href="https://github.com/vineeth34064/zomato-review-sentiment-analysis">Code</a></p>
 </td>
 </tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Ruleway</h3>
+<a href="https://github.com/vineeth34064/Ruleway"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=6&amp;r=Ruleway&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=6&amp;r=Ruleway&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Ruleway — smart traffic regulation and GPS ride monitoring" />
+</picture></a>
+<p>Smart traffic regulation application featuring GPS ride monitoring, parking lookup, trip history, a local document wallet and a searchable India and Karnataka traffic rulebook.</p>
+<p><a href="https://github.com/vineeth34064/Ruleway">Code</a></p>
+</td>
+<td width="50%" valign="top"></td>
+</tr>
 </table>
 
 ## Tech stack
