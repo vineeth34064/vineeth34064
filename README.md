@@ -90,7 +90,15 @@ I build AI-powered applications, full-stack platforms and practical automation s
 <p>Smart traffic regulation application featuring GPS ride monitoring, parking lookup, trip history, a local document wallet and a searchable India and Karnataka traffic rulebook.</p>
 <p><a href="https://github.com/vineeth34064/Ruleway">Code</a></p>
 </td>
-<td width="50%" valign="top"></td>
+<td width="50%" valign="top">
+<h3>AGENTVERSE</h3>
+<a href="https://github.com/vineeth34064/AGENTVERSE"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=7&amp;r=AGENTVERSE&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=7&amp;r=AGENTVERSE&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="AGENTVERSE — interactive AI and agentic engineering learning platform" />
+</picture></a>
+<p>Interactive AI engineering learning platform with live simulations of gradient descent, neural networks, Transformers, RAG and autonomous agents, plus 14 curriculum stages and 21 engineering project specifications.</p>
+<p><a href="https://github.com/vineeth34064/AGENTVERSE">Code</a></p>
+</td>
 </tr>
 </table>
 
