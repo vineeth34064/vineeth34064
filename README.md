@@ -109,15 +109,7 @@ I build AI-powered applications, full-stack platforms and practical automation s
 
 ## Tech stack
 
-| Layer | Toolkit |
-| :--- | :--- |
-| Languages | <img src="./assets/tech-stack-3d/languages.svg" height="72" alt="Python, C++, C, Java, JavaScript" title="Python, C++, C, Java, JavaScript" /> |
-| AI / ML | <img src="./assets/tech-stack-3d/ai-ml.svg" height="72" alt="TensorFlow, scikit-learn, OpenCV" title="TensorFlow, scikit-learn, OpenCV" /> |
-| Data | <img src="./assets/tech-stack-3d/data.svg" height="72" alt="NumPy, Pandas, Matplotlib, Jupyter" title="NumPy, Pandas, Matplotlib, Jupyter" /> |
-| Frontend | <img src="./assets/tech-stack-3d/frontend.svg" height="72" alt="React, HTML, CSS" title="React, HTML, CSS" /> |
-| Backend | <img src="./assets/tech-stack-3d/backend.svg" height="72" alt="Node.js, Express, REST APIs" title="Node.js, Express, REST APIs" /> |
-| Storage | <img src="./assets/tech-stack-3d/storage.svg" height="72" alt="MongoDB, MySQL, Firebase" title="MongoDB, MySQL, Firebase" /> |
-| Engineering | <img src="./assets/tech-stack-3d/engineering.svg" height="72" alt="Git, GitHub, Postman, VS Code, Figma" title="Git, GitHub, Postman, VS Code, Figma" /> |
+<img src="./assets/tech-stack-3d/full-width.svg" width="100%" alt="Languages: Python, C++, C, Java, JavaScript; AI/ML: TensorFlow, scikit-learn, OpenCV; Data: NumPy, Pandas, Matplotlib, Jupyter; Frontend: React, HTML, CSS; Backend: Node.js, Express, REST APIs; Storage: MongoDB, MySQL, Firebase; Engineering: Git, GitHub, Postman, VS Code, Figma" />
 
 ## Engineering practice
 
