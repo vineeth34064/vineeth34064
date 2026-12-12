@@ -25,30 +25,62 @@ I build AI-powered applications, full-stack platforms and practical automation s
 
 ## Featured projects
 
+<table width="100%">
+<tr>
+<td width="50%" valign="top">
+<h3>Hostel Administration System</h3>
 <a href="https://github.com/vineeth34064/HOSTEL-ADMINISTRATION-SYSTEM"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=0&amp;r=HOSTEL-ADMINISTRATION-SYSTEM&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=0&amp;r=HOSTEL-ADMINISTRATION-SYSTEM&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Hostel Administration System — full-stack student and administrator workflows" />
-</picture></a> <a href="https://dropdress-neural.vercel.app"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=1&amp;r=DROPDRESS&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=1&amp;r=DROPDRESS&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="DropDress — AI-assisted wardrobe management" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=0&amp;r=HOSTEL-ADMINISTRATION-SYSTEM&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Hostel Administration System — full-stack student and administrator workflows" />
 </picture></a>
-
+<p>Team-led full-stack platform for student and administrator workflows, with an AI chatbot.</p>
+<p><a href="https://github.com/vineeth34064/HOSTEL-ADMINISTRATION-SYSTEM">Code</a> · <a href="https://hostel-administration-system-fgvf.onrender.com/">Demo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>DropDress</h3>
+<a href="https://dropdress-neural.vercel.app"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=1&amp;r=DROPDRESS&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=1&amp;r=DROPDRESS&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="DropDress — AI-assisted wardrobe management" />
+</picture></a>
+<p>AI-assisted wardrobe management, outfit recommendations and virtual try-on.</p>
+<p><a href="https://github.com/vineeth34064/DROPDRESS">Code</a> · <a href="https://dropdress-neural.vercel.app/">Demo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>SkillSwap</h3>
 <a href="https://skillswap-vineet.netlify.app/"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=2&amp;r=skillswap&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=2&amp;r=skillswap&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="SkillSwap — peer learning through time credits" />
-</picture></a> <a href="https://split-ledger-swart.vercel.app"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=3&amp;r=SplitLedger&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=3&amp;r=SplitLedger&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="SplitLedger — shared expenses and settlements" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=2&amp;r=skillswap&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="SkillSwap — peer learning through time credits" />
 </picture></a>
+<p>Peer-to-peer learning platform using time credits instead of money.</p>
+<p><a href="https://github.com/vineeth34064/skillswap">Code</a> · <a href="https://skillswap-vineet.netlify.app/">Demo</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>SplitLedger</h3>
+<a href="https://split-ledger-swart.vercel.app"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=3&amp;r=SplitLedger&amp;mode=light&amp;v=2026-11-11" />
+  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=3&amp;r=SplitLedger&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="SplitLedger — shared expenses and settlements" />
+</picture></a>
+<p>Shared expense tracking and settlement for groups.</p>
+<p><a href="https://github.com/vineeth34064/SplitLedger">Code</a> · <a href="https://split-ledger-swart.vercel.app">Demo</a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>GTE-PPIS Gated</h3>
 
-| Project | Problem & approach | Explore |
-| :--- | :--- | :--- |
-| **DropDress** | AI-assisted wardrobe management, outfit recommendations and virtual try-on. | [Code](https://github.com/vineeth34064/DROPDRESS) · [Demo](https://dropdress-neural.vercel.app/) |
-| **Hostel Administration System** | Team-led full-stack platform for student and administrator workflows, with an AI chatbot. | [Code](https://github.com/vineeth34064/HOSTEL-ADMINISTRATION-SYSTEM) · [Demo](https://hostel-administration-system-fgvf.onrender.com/) |
-| **SkillSwap** | Peer-to-peer learning platform using time credits instead of money. | [Code](https://github.com/vineeth34064/skillswap) · [Demo](https://skillswap-vineet.netlify.app/) |
-| **SplitLedger** | Shared expense tracking and settlement for groups. | [Code](https://github.com/vineeth34064/SplitLedger) · [Demo](https://split-ledger-swart.vercel.app) |
-| **GTE-PPIS Gated** | Research experiments on graph-based protein–protein interaction site prediction. | [Code](https://github.com/vineeth34064/gte-ppis-gated) |
-| **Zomato Sentiment Analysis** | NLP-based analysis of restaurant reviews. | [Code](https://github.com/vineeth34064/zomato-review-sentiment-analysis) |
+<p>Research experiments on graph-based protein–protein interaction site prediction.</p>
+<p><a href="https://github.com/vineeth34064/gte-ppis-gated">Code</a></p>
+</td>
+<td width="50%" valign="top">
+<h3>Zomato Sentiment Analysis</h3>
+
+<p>NLP-based analysis of restaurant reviews.</p>
+<p><a href="https://github.com/vineeth34064/zomato-review-sentiment-analysis">Code</a></p>
+</td>
+</tr>
+</table>
 
 ## Tech stack
 
