@@ -1,83 +1,222 @@
-# Vineet Ramayya Polampalli
+<div align="center">
 
-**AI/ML Developer · Full-stack Developer · B.Tech CSE, IIITDM Kurnool**
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:080D19,50:163B68,100:0891B2&amp;height=180&amp;section=header&amp;text=VINEET%20POLAMPALLI&amp;fontSize=38&amp;fontColor=FFFFFF&amp;animation=fadeIn" width="100%" alt="Vineet Polampalli"/>
 
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=vineeth34064"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=vineeth34064&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F140257109%3Fu%3Dde012ae37774ca8fc5296c5d5434b25637bd9a80%26v%3D4&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-graph?username=vineeth34064&amp;avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F140257109%3Fu%3Dde012ae37774ca8fc5296c5d5434b25637bd9a80%26v%3D4&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Interactive-style map of Vineet Ramayya Polampalli's public projects" />
-</picture></a>
+<img src="https://raw.githubusercontent.com/SP-XD/SP-XD/main/images/hellocoders_rounded.gif" width="100%" alt="Animated developer illustration"/>
+
+# Engineering intelligent systems
+
+**AI/ML Developer · Software Developer · CSE Undergraduate**
+
+`Artificial Intelligence` · `Software Engineering` · `Research`
+
+[![Portfolio](https://img.shields.io/badge/PORTFOLIO-080D19?style=for-the-badge&logo=vercel&logoColor=22D3EE)](https://vineet-polampalli.vercel.app)
+[![GitHub](https://img.shields.io/badge/GITHUB-080D19?style=for-the-badge&logo=github&logoColor=22D3EE)](https://github.com/vineeth34064)
+[![Email](https://img.shields.io/badge/CONTACT-080D19?style=for-the-badge&logo=gmail&logoColor=22D3EE)](mailto:vineethpolampali@gmail.com)
+
+</div>
+
+---
+
+## 01 // About me
+
+Computer Science and Engineering undergraduate at
+**IIITDM Kurnool (2023–2027)**.
+
+I develop AI-powered applications, full-stack platforms
+and software solutions for practical problems.
+
+```python
+class Developer:
+    name = "Vineet Ramayya Polampalli"
+    education = "IIITDM Kurnool"
+    domains = [
+        "Artificial Intelligence",
+        "Machine Learning",
+        "Software Engineering",
+        "Deep Learning"
+    ]
+    current_focus = "Agentic AI"
+    open_to = "AI/ML and Software Engineering Internships"
+```
+
+---
+
+## 02 // Engineering domains
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### AI Engineering
+
+- Machine Learning
+- Deep Learning
+- Natural Language Processing
+- Computer Vision
+- Agentic AI
+
+</td>
+<td width="50%" valign="top">
+
+### Software Engineering
+
+- Full-stack applications
+- REST API development
+- Database design
+- Real-time systems
+- Data structures and algorithms
+
+</td>
+</tr>
+</table>
+
+---
+
+## 03 // Featured projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### DropDress
+
+AI-assisted wardrobe management platform with
+contextual recommendations and virtual try-on.
+
+`AI` `MERN` `Computer Vision`
+
+[Source Code](https://github.com/vineeth34064/DROPDRESS) ·
+[Live Demo](https://dropdress-neural.vercel.app)
+
+</td>
+<td width="50%" valign="top">
+
+### Hostel Administration System
+
+Team-led campus management platform.
+My contributions include emergency alerts,
+gate passes, mess menus and anti-ragging reports.
+
+`React` `Node.js` `MongoDB`
+
+[Source Code](https://github.com/vineeth34064/HOSTEL-ADMINISTRATION-SYSTEM) ·
+[Live Demo](https://hostel-administration-system-fgvf.onrender.com/)
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### SkillSwap
+
+Peer-to-peer learning platform with time-credit
+accounting, mentor matching and real-time messaging.
+
+`MERN` `Socket.io` `Time Banking`
+
+[Source Code](https://github.com/vineeth34064/skillswap) ·
+[Live Demo](https://skillswap-vineet.netlify.app)
+
+</td>
+<td width="50%" valign="top">
+
+### SplitLedger
+
+Group expense management with greedy debt settlement,
+audit logging and real-time synchronization.
+
+`Algorithms` `MERN` `FinTech`
+
+[Source Code](https://github.com/vineeth34064/SplitLedger) ·
+[Live Demo](https://split-ledger-swart.vercel.app)
+
+</td>
+</tr>
+</table>
+
+---
+
+## 04 // Research & Machine Learning
+
+| Project | Technical approach |
+|---|---|
+| [GTE-PPIS](https://github.com/vineeth34064/gte-ppis-gated) | Graph Transformers and Equivariant GNNs |
+| [Sentiment Analysis](https://github.com/vineeth34064/zomato-review-sentiment-analysis) | NLP, Bag of Words and Gaussian Naive Bayes |
+| [Machine Learning](https://github.com/vineeth34064/machine_learning_projects) | Applied machine learning experiments |
+| [DSA Practice](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE) | Algorithms and problem solving |
+
+---
+
+## 05 // Technical arsenal
+
+<div align="center">
+
+### Programming languages
+
+<img src="https://skillicons.dev/icons?i=python,cpp,c,java,js" alt="Programming languages"/>
+
+### AI / ML
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow,opencv,sklearn" alt="Machine learning frameworks"/>
+
+### Full-stack development
+
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,html,css,tailwind,vite" alt="Full-stack technologies"/>
+
+### Databases & tools
+
+<img src="https://skillicons.dev/icons?i=mongodb,mysql,firebase,git,github,postman,vscode,linux" alt="Databases and engineering tools"/>
+
+</div>
+
+---
+
+## 06 // GitHub telemetry
+
+<div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-legend?username=vineeth34064&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-legend?username=vineeth34064&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Programming languages represented on the project map" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=vineeth34064&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/atlas-log?username=vineeth34064&amp;mode=dark" width="100%" alt="GitHub contribution history and streak" />
 </picture>
 
-[Portfolio](https://vineet-polampalli.vercel.app) · [Email](mailto:vineethpolampali@gmail.com) · [GitHub repositories](https://github.com/vineeth34064?tab=repositories)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=vineeth34064&amp;bg_color=080d19&amp;color=22d3ee&amp;line=0891b2&amp;point=ffffff&amp;hide_border=true&amp;area=true" width="100%" alt="GitHub activity graph"/>
 
-## About me
+</div>
 
-I build AI-powered applications, full-stack platforms and practical automation systems. I study Computer Science and Engineering at IIITDM Kurnool and am currently learning agentic AI, model evaluation and scalable backend design. Open to AI/ML and software engineering internships.
+---
+
+## 07 // Repository ecosystem
 
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-about?username=vineeth34064&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-about?username=vineeth34064&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="About Vineet Ramayya Polampalli, Computer Science and Engineering undergraduate at IIITDM Kurnool" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-graph?username=vineeth34064&amp;mode=light" />
+  <img src="https://www.gitskins.com/api/section/map-graph?username=vineeth34064&amp;mode=dark" width="100%" alt="Map of public GitHub repositories"/>
 </picture>
 
-## Featured projects
+---
 
-<a href="https://github.com/vineeth34064/HOSTEL-ADMINISTRATION-SYSTEM"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=0&amp;r=HOSTEL-ADMINISTRATION-SYSTEM&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=0&amp;r=HOSTEL-ADMINISTRATION-SYSTEM&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="Hostel Administration System — full-stack student and administrator workflows" />
-</picture></a> <a href="https://dropdress-neural.vercel.app"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=1&amp;r=DROPDRESS&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=1&amp;r=DROPDRESS&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="DropDress — AI-assisted wardrobe management" />
-</picture></a>
+## 08 // Currently exploring
 
-<a href="https://skillswap-vineet.netlify.app/"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=2&amp;r=skillswap&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=2&amp;r=skillswap&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="SkillSwap — peer learning through time credits" />
-</picture></a> <a href="https://split-ledger-swart.vercel.app"><picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=3&amp;r=SplitLedger&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/map-card?username=vineeth34064&amp;i=3&amp;r=SplitLedger&amp;mode=dark&amp;v=2026-11-11" width="49%" alt="SplitLedger — shared expenses and settlements" />
-</picture></a>
+```text
+> Agentic AI systems
+> LLM application engineering
+> Graph neural networks
+> Model evaluation
+> Scalable backend architecture
+> Intelligent automation
+```
 
-| Project | Problem & approach | Explore |
-| :--- | :--- | :--- |
-| **DropDress** | AI-assisted wardrobe management, outfit recommendations and virtual try-on. | [Code](https://github.com/vineeth34064/DROPDRESS) · [Demo](https://dropdress-neural.vercel.app/) |
-| **Hostel Administration System** | Team-led full-stack platform for student and administrator workflows, with an AI chatbot. | [Code](https://github.com/vineeth34064/HOSTEL-ADMINISTRATION-SYSTEM) · [Demo](https://hostel-administration-system-fgvf.onrender.com/) |
-| **SkillSwap** | Peer-to-peer learning platform using time credits instead of money. | [Code](https://github.com/vineeth34064/skillswap) · [Demo](https://skillswap-vineet.netlify.app/) |
-| **SplitLedger** | Shared expense tracking and settlement for groups. | [Code](https://github.com/vineeth34064/SplitLedger) · [Demo](https://split-ledger-swart.vercel.app) |
-| **GTE-PPIS Gated** | Research experiments on graph-based protein–protein interaction site prediction. | [Code](https://github.com/vineeth34064/gte-ppis-gated) |
-| **Zomato Sentiment Analysis** | NLP-based analysis of restaurant reviews. | [Code](https://github.com/vineeth34064/zomato-review-sentiment-analysis) |
+---
 
-## Tech stack
+<div align="center">
 
-| Layer | Toolkit |
-| :--- | :--- |
-| Languages | Python · C++ · C · Java · JavaScript |
-| AI / ML | TensorFlow · scikit-learn · OpenCV |
-| Data | NumPy · Pandas · Matplotlib · Jupyter |
-| Frontend | React · HTML · CSS |
-| Backend | Node.js · Express · REST APIs |
-| Storage | MongoDB · MySQL · Firebase |
-| Engineering | Git · GitHub · Postman · VS Code · Figma |
+### Let's build intelligent software.
 
-## Engineering practice
+[Portfolio](https://vineet-polampalli.vercel.app) ·
+[Email](mailto:vineethpolampali@gmail.com) ·
+[Repositories](https://github.com/vineeth34064?tab=repositories)
 
-- [Data structures and algorithms](https://github.com/vineeth34064/LEETCODE_DSA_PRACTICE)
-- [Machine learning experiments](https://github.com/vineeth34064/machine_learning_projects)
-- [Netflix recommendation system](https://github.com/vineeth34064/Netflix-movie-recommendation-system.)
-- Currently learning: LLM applications, agent workflows, evaluation and system design.
+<img src="https://capsule-render.vercel.app/api?type=waving&amp;color=0:080D19,100:0891B2&amp;height=100&amp;section=footer" width="100%" alt="Profile footer"/>
 
-## GitHub activity
-
-<picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/atlas-log?username=vineeth34064&amp;mode=light&amp;v=2026-11-11" />
-  <img src="https://www.gitskins.com/api/section/atlas-log?username=vineeth34064&amp;mode=dark&amp;v=2026-11-11" width="100%" alt="Contribution activity over the last 26 weeks, streak and annual activity" />
-</picture>
-
-## Contact
-
-[Email](mailto:vineethpolampali@gmail.com) · [Portfolio](https://vineet-polampalli.vercel.app) · [GitHub](https://github.com/vineeth34064)
-
-<sub>Project Map · drawn from public repositories · made with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=vineeth34064">GitSkins</a></sub>
+</div>
