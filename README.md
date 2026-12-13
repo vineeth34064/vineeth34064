@@ -32,6 +32,14 @@ I build AI-powered applications, full-stack platforms and practical automation s
 
 <table width="100%">
 <tr>
+<td colspan="2" valign="top">
+<h3>VoxInvoice</h3>
+<a href="https://github.com/vineeth34064/VOXINVOICE"><img src="https://raw.githubusercontent.com/vineeth34064/VOXINVOICE/main/docs/images/voxinvoice/01-dashboard.webp" width="100%" alt="VoxInvoice dashboard showing billing activity" /></a>
+<p>GST invoicing from voice, text, or scanned bills, with TallyPrime customer and stock lookup, voucher verification, and PDF downloads.</p>
+<p><a href="https://github.com/vineeth34064/VOXINVOICE">Code</a> · <a href="https://github.com/vineeth34064/VOXINVOICE#see-voxinvoice-in-action">Screenshots</a> · <a href="https://github.com/vineeth34064/VOXINVOICE/blob/main/docs/USER_GUIDE.md">Beginner’s guide</a></p>
+</td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 <h3>Hostel Administration System</h3>
 <a href="https://github.com/vineeth34064/HOSTEL-ADMINISTRATION-SYSTEM"><picture>
